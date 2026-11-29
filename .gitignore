@@ -1,0 +1,7 @@
+# build artifacts
+*.pdb
+*.obj
+*.bak
+
+# local test configs
+/test-config/
