@@ -1,5 +1,12 @@
 # GigaChat для OpenCode
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Open Source](https://img.shields.io/badge/open%20source-yes-brightgreen.svg)](#лицензия)
+
+**Проект с открытым исходным кодом (MIT).** Весь код лежит в этом репозитории:
+плагин `plugin/index.ts`, установщик `installer/Installer.cs` и скрипт сборки.
+Можно читать, проверять, менять и распространять.
+
 Готовый провайдер GigaChat для [OpenCode](https://opencode.ai): установщик
 `.exe` просит ключ авторизации Sber, раскладывает плагин и настраивает
 `opencode.json`. Ключ в программу не вшит — он спрашивается при запуске и
