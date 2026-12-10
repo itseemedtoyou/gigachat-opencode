@@ -1,9 +1,12 @@
 # GigaChat для OpenCode
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Open Source](https://img.shields.io/badge/open%20source-yes-brightgreen.svg)](#лицензия)
+[![OpenCode](https://img.shields.io/badge/OpenCode-plugin-blueviolet.svg)](https://opencode.ai)
+[![GigaChat](https://img.shields.io/badge/GigaChat-Sber-green.svg)](https://giga.chat)
+[![Platform: Windows](https://img.shields.io/badge/platform-Windows-lightgrey.svg)](#быстрый-старт)
+[![Release](https://img.shields.io/github/v/release/itseemedtoyou/gigachat-opencode?label=release)](https://github.com/itseemedtoyou/gigachat-opencode/releases)
 
-**Проект с открытым исходным кодом (MIT).** Весь код лежит в этом репозитории:
+**Плагин GigaChat (Sber) для OpenCode.** Проект с открытым исходным кодом (MIT). Весь код лежит в репозитории:
 плагин `plugin/index.ts`, установщик `installer/Installer.cs` и скрипт сборки.
 Можно читать, проверять, менять и распространять.
 
@@ -11,6 +14,8 @@
 `.exe` просит ключ авторизации Sber, раскладывает плагин и настраивает
 `opencode.json`. Ключ в программу не вшит — он спрашивается при запуске и
 хранится только локально.
+
+Подробная инструкция в TXT — [`docs/ГАЙД-ПО-УСТАНОВКЕ.txt`](docs/ГАЙД-ПО-УСТАНОВКЕ.txt).
 
 ## Быстрый старт
 
@@ -114,3 +119,7 @@ GigaChat-Setup.exe --uninstall
 ## Лицензия
 
 MIT, см. [LICENSE](LICENSE).
+
+## Ключевые слова
+
+GigaChat для OpenCode, плагин GigaChat, GigaChat Sber, GigaChat API, провайдер GigaChat, OpenCode plugin, OpenCode AI, нейросеть GigaChat, GigaChat 2 Max, GigaChat 3 Ultra, российская LLM, OpenAI-compatible, Sber AI, установщик Windows, TypeScript, Bun, opencode.json.

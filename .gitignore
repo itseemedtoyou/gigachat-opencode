@@ -2,6 +2,19 @@
 *.pdb
 *.obj
 *.bak
+opencode.json.bak
 
 # local test configs
 /test-config/
+
+# secrets and local env
+.env
+*.key
+gigachat.key
+
+# Node / editors / OS
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
